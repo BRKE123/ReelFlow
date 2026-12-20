@@ -24,3 +24,7 @@ Version 1.0.1 was tested on simulated feeds with mocked browser APIs. Live compa
 ## Development
 
 No build is required for Chrome or Brave. Edit the files in `ReelFlow/` and reload the extension. Run `python3 build.py` with Python 3.12 to regenerate the manifests and package both Chromium and Firefox ZIPs. Edit manifest settings in build.py because it overwrites the Chromium manifest. For the simulated tests install Playwright for Python and Chromium at /usr/bin/chromium, then run `python3 test.py`.
+
+## License
+
+ReelFlow is available under the [MIT License](LICENSE).
