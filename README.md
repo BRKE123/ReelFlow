@@ -1,5 +1,7 @@
 # ReelFlow
 
+[Download ReelFlow and view installation instructions](https://brke123.github.io/ReelFlow/)
+
 Automatically advance Instagram Reels, YouTube Shorts, Facebook Reels and TikTok videos in desktop Chrome and Brave. Choose video completion or a timer, set a delay and enable each platform separately.
 
 ![ReelFlow popup](Preview.png)
